@@ -14,7 +14,7 @@
 
 ###
 
-<h2 align="left">Atuais praticas</h2>
+<h2 align="left">Atuais práticas</h2>
 
 ###
 
